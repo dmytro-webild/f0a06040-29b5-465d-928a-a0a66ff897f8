@@ -83,7 +83,7 @@ export default function LandingPage() {
         {
           title: "All-Day Dining",          description: "Breakfast, brunch, lunch, dinner, or late-night meals. We are ready when you are.",          imageSrc: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1000",          imageAlt: "All-day dining setup"},
         {
-          title: "Drinks & Vibes",          description: "Expertly crafted cocktails, fine wines, and an atmosphere that shifts with your mood.",          imageSrc: "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=1000",          imageAlt: "Cocktails and lounge vibe"},
+          title: "Drinks & Vibes",          description: "Expertly crafted cocktails, fine wines, and an atmosphere that shifts with your mood.",          imageSrc: "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=1000&_wi=1",          imageAlt: "Cocktails and lounge vibe"},
         {
           title: "Comfort & Ease",          description: "Delivery, takeaway, drive-through, reservations, and ample parking for every guest.",          imageSrc: "https://images.unsplash.com/photo-1506368249639-73a05d6de64d?q=80&w=1000",          imageAlt: "Comfortable restaurant amenities"},
       ]}
@@ -156,7 +156,7 @@ export default function LandingPage() {
         {
           title: "Culinary Art",          description: "Perfectly plated goodness.",          imageSrc: "https://images.unsplash.com/photo-1473093226795-af9932fe5856?q=80&w=1000",          imageAlt: "Gourmet food plate presentation"},
         {
-          title: "Bar Vibes",          description: "Crafted to perfection.",          imageSrc: "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=1000",          imageAlt: "Cocktail glass neon lights"},
+          title: "Bar Vibes",          description: "Crafted to perfection.",          imageSrc: "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=1000&_wi=2",          imageAlt: "Cocktail glass neon lights"},
       ]}
       title="A Visual Journey"
       description="Step inside Obudu Place."
