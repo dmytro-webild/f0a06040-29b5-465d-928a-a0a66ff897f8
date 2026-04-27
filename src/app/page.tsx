@@ -72,7 +72,7 @@ export default function LandingPage() {
           href: "#menu",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxZMWbsaPtXU26VG6ebE9WmMZS/uploaded-1777329208238-sjaa5dnm.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxZMWbsaPtXU26VG6ebE9WmMZS/uploaded-1777329208238-sjaa5dnm.jpg?_wi=1"
       imageAlt="User provided hero image"
     />
   </div>
@@ -103,19 +103,19 @@ export default function LandingPage() {
         {
           title: "All-Day Dining",
           description: "Breakfast, brunch, lunch, dinner, or late-night meals. We are ready when you are.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxZMWbsaPtXU26VG6ebE9WmMZS/uploaded-1777329208238-bnjdd4co.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxZMWbsaPtXU26VG6ebE9WmMZS/uploaded-1777329208238-bnjdd4co.jpg?_wi=1",
           imageAlt: "All-day dining setup",
         },
         {
           title: "Drinks & Vibes",
           description: "Expertly crafted cocktails, fine wines, and an atmosphere that shifts with your mood.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxZMWbsaPtXU26VG6ebE9WmMZS/uploaded-1777329208238-ey9o8of3.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxZMWbsaPtXU26VG6ebE9WmMZS/uploaded-1777329208238-ey9o8of3.jpg?_wi=1",
           imageAlt: "Cocktails and lounge vibe",
         },
         {
           title: "Comfort & Ease",
           description: "Delivery, takeaway, drive-through, reservations, and ample parking for every guest.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxZMWbsaPtXU26VG6ebE9WmMZS/uploaded-1777329208238-glgnsffz.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxZMWbsaPtXU26VG6ebE9WmMZS/uploaded-1777329208238-glgnsffz.jpg?_wi=1",
           imageAlt: "Comfortable restaurant amenities",
         },
       ]}
@@ -216,7 +216,7 @@ export default function LandingPage() {
           quote: "Perfect spot any time of day.",
           tag: "Dining",
           avatarSrc: "http://img.b2bpic.net/free-photo/cafe-with-burning-candles-tables_140725-7784.jpg",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxZMWbsaPtXU26VG6ebE9WmMZS/uploaded-1777329208238-sjaa5dnm.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxZMWbsaPtXU26VG6ebE9WmMZS/uploaded-1777329208238-sjaa5dnm.jpg?_wi=2",
           imageAlt: "luxury restaurant dining setting",
         },
         {
@@ -238,7 +238,7 @@ export default function LandingPage() {
           quote: "One of Abuja’s most reliable places.",
           tag: "Dining",
           avatarSrc: "http://img.b2bpic.net/free-photo/front-view-male-bartender-front-bar-desk-making-drink-yellow-wall-alcohol-night-youth-drink-club_140725-121464.jpg",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxZMWbsaPtXU26VG6ebE9WmMZS/uploaded-1777329208238-bnjdd4co.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxZMWbsaPtXU26VG6ebE9WmMZS/uploaded-1777329208238-bnjdd4co.jpg?_wi=2",
           imageAlt: "luxury restaurant dining setting",
         },
         {
@@ -249,7 +249,7 @@ export default function LandingPage() {
           quote: "Cocktails and desserts were amazing.",
           tag: "Social",
           avatarSrc: "http://img.b2bpic.net/free-photo/front-view-dark-square-plates-with-golden-fork-knife-cup-dark-background_179666-19331.jpg",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxZMWbsaPtXU26VG6ebE9WmMZS/uploaded-1777329208238-ey9o8of3.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxZMWbsaPtXU26VG6ebE9WmMZS/uploaded-1777329208238-ey9o8of3.jpg?_wi=2",
           imageAlt: "luxury restaurant dining setting",
         },
         {
@@ -260,7 +260,7 @@ export default function LandingPage() {
           quote: "Family friendly and always consistent.",
           tag: "Family",
           avatarSrc: "http://img.b2bpic.net/free-photo/empty-chair-table_1339-4303.jpg",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxZMWbsaPtXU26VG6ebE9WmMZS/uploaded-1777329208238-glgnsffz.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxZMWbsaPtXU26VG6ebE9WmMZS/uploaded-1777329208238-glgnsffz.jpg?_wi=2",
           imageAlt: "luxury restaurant dining setting",
         },
       ]}
