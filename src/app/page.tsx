@@ -57,8 +57,8 @@ export default function LandingPage() {
         {
           text: "Order Now",          href: "#menu"},
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxZMWbsaPtXU26VG6ebE9WmMZS/uploaded-1777329208238-sjaa5dnm.jpg?_wi=1"
-      imageAlt="User provided hero image"
+      imageSrc="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=2000"
+      imageAlt="Premium dining atmosphere at Obudu Place"
     />
   </div>
 
